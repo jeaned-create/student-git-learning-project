@@ -1,4 +1,3 @@
-# Student Git Learning Project
 
 ## Project Description
 This project demonstrates Git and GitHub concepts:
@@ -9,3 +8,8 @@ This project demonstrates Git and GitHub concepts:
     <p>A practical demonstration of Git workflow.</p>
 </body>
 </html>
+
+## Added Features
+- CSS stylesheet for better design
+- Responsive HTML structure
+- Improved user interface
